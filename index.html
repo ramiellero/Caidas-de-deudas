@@ -2183,7 +2183,9 @@
 
       <div class="deals-filter-group">
         <span class="deals-filter-label">Calificación</span>
-        <input type="text" class="deals-filter-input" id="deals-f-calif" placeholder="Ej: AAA, B-…" oninput="_dealsApplyFilters()">
+        <select class="deals-filter-input" id="deals-f-calif" onchange="_dealsApplyFilters()">
+          <option value="">Todas</option>
+        </select>
       </div>
 
       <div class="deals-filter-group">
@@ -5547,12 +5549,56 @@ async function initBajoImpactoSection() {
   try {
     const text = await _csvFetch('Deals/emisiones_on_bajo_impacto.csv').catch(() => '');
     _dealsLowRows = _dealsParseRowsFromCsv(text);
+    _dealsPopulateCalif();
     _dealsApplyLowFilters();
   } catch(e) {
     console.error('Deals ON < 10MM: error loading CSV', e);
     document.getElementById('deals-bajo-tbody').innerHTML =
       '<tr><td colspan="8" class="deals-empty">Error cargando datos.</td></tr>';
   }
+}
+
+// ── Calificación: extrae las notas "limpias" de un texto como
+//    "AAA (Fix SCR) / AA+ (Moody´s)" → ['AAA', 'AA+']. Sin nota → ['SC'].
+const _DEALS_CALIF_ORDER = [
+  'AAA','AA+','AA','AA-','A+','A','A-','BBB+','BBB','BBB-','BB+','BB','BB-','B+','B','B-',
+  'CCC+','CCC','CCC-','CC','C','D',
+  'Aaa','Aa1','Aa2','Aa3','Baa1','Baa2','Baa3','Ba1','Ba2','Ba3','B1','B2','B3','Caa1','Caa2','Caa3','Ca',
+  'A1+','A1','A2','A3','A-1+','A-1','A-2','A-3',
+  'SC'
+];
+const _DEALS_CALIF_SET = new Set(_DEALS_CALIF_ORDER);
+
+function _dealsCalifTokens(r) {
+  if (r._califTokens) return r._califTokens;
+  let s = (r._calif || '').replace(/[–—]/g, '-');
+  if (/^\s*a informar/i.test(s)) s = '';
+  s = s.replace(/\([^()]*\)/g, ' ').replace(/\(.*$/, ' ');   // saca "(Fix SCR)", "(Moody´s)", etc.
+  const out = [];
+  s.split(/[\/,]|\s-\s/).forEach(chunk => {
+    chunk.trim().split(/\s+/).forEach(w => {
+      w = w.replace(/^ra(?=[A-Z])/, '').replace(/-RR\d$/i, '');   // raAAA → AAA, B-RR3 → B
+      if (w === 'A+1') w = 'A1+';                                       // typo frecuente
+      w = w.replace(/^CAA(?=\d$)/, 'Caa');                              // CAA3 → Caa3
+      if (_DEALS_CALIF_SET.has(w) && w !== 'SC' && !out.includes(w)) out.push(w);
+    });
+  });
+  if (!out.length) out.push('SC');
+  r._califTokens = out;
+  return out;
+}
+
+function _dealsPopulateCalif() {
+  const sel = document.getElementById('deals-f-calif');
+  if (!sel) return;
+  const prev = sel.value;
+  const found = new Set();
+  _dealsAllRows.concat(_dealsLowRows).forEach(r => _dealsCalifTokens(r).forEach(t => found.add(t)));
+  sel.innerHTML = '<option value="">Todas</option>' + _DEALS_CALIF_ORDER
+    .filter(t => found.has(t))
+    .map(t => `<option value="${t}">${t === 'SC' ? 'Sin calificación' : t}</option>`)
+    .join('');
+  if (found.has(prev)) sel.value = prev;
 }
 
 function _dealsPopulateDropdowns() {
@@ -5568,6 +5614,8 @@ function _dealsPopulateDropdowns() {
   tasas.forEach(t => {
     const o = document.createElement('option'); o.value = t; o.textContent = t; tSel.appendChild(o);
   });
+
+  _dealsPopulateCalif();
 }
 
 // ─────────────────────────────────────────────
@@ -5672,7 +5720,7 @@ function _dealsApplyFilters() {
   const moneda = document.getElementById('deals-f-moneda').value.toLowerCase();
   const tasa   = document.getElementById('deals-f-tasa').value.toLowerCase();
   const emisor = document.getElementById('deals-f-emisor').value.toLowerCase().trim();
-  const calif  = document.getElementById('deals-f-calif').value.toLowerCase().trim();
+  const calif  = document.getElementById('deals-f-calif').value;
   const plazo  = document.getElementById('deals-f-plazo').value;
   const [plazoMin, plazoMax] = plazo ? plazo.split('-').map(Number) : [null, null];
 
@@ -5682,7 +5730,7 @@ function _dealsApplyFilters() {
     if (moneda && r._moneda.toLowerCase() !== moneda) return false;
     if (tasa   && r._tasa.toLowerCase()   !== tasa)   return false;
     if (emisor && !r._emisor.toLowerCase().includes(emisor)) return false;
-    if (calif  && !r._calif.toLowerCase().includes(calif))   return false;
+    if (calif  && !_dealsCalifTokens(r).includes(calif))     return false;
     if (plazo  && (r._plazo < plazoMin || r._plazo > plazoMax)) return false;
     return true;
   });
@@ -5704,7 +5752,7 @@ function _dealsApplyLowFilters() {
   const moneda = document.getElementById('deals-f-moneda').value.toLowerCase();
   const tasa   = document.getElementById('deals-f-tasa').value.toLowerCase();
   const emisor = document.getElementById('deals-f-emisor').value.toLowerCase().trim();
-  const calif  = document.getElementById('deals-f-calif').value.toLowerCase().trim();
+  const calif  = document.getElementById('deals-f-calif').value;
   const plazo  = document.getElementById('deals-f-plazo').value;
   const [plazoMin, plazoMax] = plazo ? plazo.split('-').map(Number) : [null, null];
 
@@ -5714,7 +5762,7 @@ function _dealsApplyLowFilters() {
     if (moneda && r._moneda.toLowerCase() !== moneda) return false;
     if (tasa   && r._tasa.toLowerCase()   !== tasa)   return false;
     if (emisor && !r._emisor.toLowerCase().includes(emisor)) return false;
-    if (calif  && !r._calif.toLowerCase().includes(calif))   return false;
+    if (calif  && !_dealsCalifTokens(r).includes(calif))     return false;
     if (plazo  && (r._plazo < plazoMin || r._plazo > plazoMax)) return false;
     return true;
   });

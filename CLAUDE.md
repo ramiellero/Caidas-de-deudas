@@ -495,7 +495,7 @@ Sección de emisiones de ONs del mercado argentino. Fuente: `emisiones_obligacio
 - Moneda: dropdown con valores únicos normalizados del CSV
 - Tasa: dropdown (tipo de tasa)
 - Emisor: búsqueda textual libre (parcial, case-insensitive)
-- Calificación: búsqueda textual libre
+- Calificación: dropdown (AAA, AA+, …, B-, Caa1, A1+, A-1, Sin calificación). `_dealsCalifTokens(r)` extrae las notas "limpias" del texto crudo (saca agencia entre paréntesis, separa por `/`; ej. `"AAA (Fix SCR) / AA+ (Moody´s)"` → `AAA`, `AA+`) y una emisión con varias notas aparece bajo cada una; filas sin nota reconocible → `SC` ("Sin calificación"). `_dealsPopulateCalif()` arma las opciones con las notas presentes en ambos CSVs (tabla principal + ON<10MM), en el orden de `_DEALS_CALIF_ORDER`
 - Botón "Limpiar filtros": restaura los defaults de fecha y vacía el resto
 
 **Tarjetas de resumen** (pills compactas, una sola línea): muestra el conteo de emisiones filtradas + VN total agrupado por Moneda. Los monedas se agrupan por sus valores normalizados.
