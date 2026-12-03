@@ -1,4 +1,4 @@
-2 de diciembre de 2026
+3 de diciembre de 2026
 Esteinformeseproveesolamenteparasuinformaciónynorepresentaunaofertaparacomprarovenderinstrumentos.Serecomiendaalosinteresadoscontactaralaentidadconlaqueoperan,oalaentidadqueleproveyóeste
 informe si desean más información. La información en este reporte se obtuvo de fuentes que StoneX Securities S.A. cree que sonconfiables, pero StoneX no garantiza que la información sea correcta o completa. Cualquier
 Presentation Heading | 1
@@ -8,37 +8,14 @@ Resultados
 Tasa Spread TNA30d - Fecha de Duration Maturity Última Fecha de Tipo de Fecha de
 Tasa / Precio de Corte TIR Proyectada TNA (30días) Emisión Serie Clase Moneda VN Cupón Calificación
 Tamar Tamar Licitación (Meses) (días) Pago Licitación Liquidación
-ON Hijos de Salvador Muñoz (Pyme) (Integra
-8,75% - 8,94% - - mar, 1 dic I V USD Mep USD 3.978.149 8,75% 22,57 731 04/12/2028 A (Fix SCR) Tasa vie, 4 dic
-únicamente en especie)
-ON Hijos de Salvador Muñoz (Pyme) (Integra en
-8,75% - 8,94% - - mar, 1 dic II V USD Mep USD 11.021.851 8,75% 22,57 731 04/12/2028 A (Fix SCR) Tasa vie, 4 dic
-efectivo y/o en especie)
-A1+ (Fix SCR) /
-TAMAR+4,00% 23,3125% 30,24% 3,40% 26,71% mar, 1 dic ON Mercado Pago - 9 ARS $111.507.695.758 TAMAR+4,00% 10,90 365 03/12/2027 Margen jue, 3 dic
-ML A-1 (Moody´s)
-Letras del Tesoro de la Provincia de Río Negro
-TAMAR+7,00% 23,3125% 33,94% 6,27% 29,58% mar, 1 dic II - ARS $50.104.000.000 TAMAR+7,00% 10,79 365 03/12/2027 ML B (Moody´s) Margen jue, 3 dic
-(integra en efectivo y/o en especie)
-TAMAR+4,00% 23,3125% 30,24% 3,40% 26,71% mar, 1 dic ON Pyme Garantizada Laboratorio Varifarma I - ARS $2.750.000.000 TAMAR+4,00% 17,37 731 03/12/2028 SC Margen jue, 3 dic
+4,49% - 4,54% - - mié, 2 dic ON Banco de Valores - 5 USD Mep USD 19.969.323 4,49% 11,87 365 03/12/2027 A1+ (Fix SCR) Tasa jue, 3 dic
+5,50% - 5,57% - - mié, 2 dic ON Banco de Valores - 6 USD Cable USD 9.994.328 5,50% 17,57 548 04/06/2028 AA+ (Fix SCR) Tasa vie, 4 dic
+TAMAR+7,00% 23,8750% 33,26% 5,18% 29,06% mié, 2 dic ON Pyme Garantizada Cumar I - ARS $400.000.000 TAMAR+7,00% 13,10 731 04/12/2028 SC Margen vie, 4 dic
+Títulos de Deuda Públicos Garantizados de la
+TAMAR+12,00% 23,8750% 41,16% 11,10% 34,97% mié, 2 dic I - ARS $80.000.000.000 TAMAR+12,00% 12,01 456 03/03/2028 A (Moody´s) Margen jue, 3 dic
+Municipalidad de Córdoba
 Presentation Heading |
 Licita hoy
-OPERACIONES DE TERCEROS
-Fecha de Duration Última Fecha de Tipo de Fecha de
-Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
-Licitación (meses) Pago Licitación Liquidación
-mié, 2 dic ON Pyme Garantizada Cumar I $400.000.000 - ARS $400.000.000 TAMAR+Mg 13,41 731 04/12/2028 SC Margen vie, 4 dic
-mié, 2 dic ON Banco de Valores - 5 USD Mep A licitar 11,88 365 03/12/2027 A1+ (Fix SCR) Tasa jue, 3 dic
-USD 20.000.000 (amp. h/ USD 20.000.000 (amp. h/
-USD 30.000.000) USD 30.000.000)
-mié, 2 dic ON Banco de Valores - 6 USD Cable A licitar 17,60 548 04/06/2028 AA+ (Fix SCR) Tasa vie, 4 dic
-Títulos de Deuda Públicos
-$20.000.000.000 (amp. h/ $20.000.000.000 (amp. h/
-mié, 2 dic Garantizados de la Municipalidad de I - ARS TAMAR+Mg 12,28 456 03/03/2028 A (Moody´s) Margen jue, 3 dic
-$80.000.000.000) $80.000.000.000)
-Córdoba
-Presentation Heading |
-Operaciones en Difusión
 STONEX
 Fecha de Duration Última Fecha de Tipo de Fecha de
 Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
@@ -57,6 +34,15 @@ jue, 3 dic ON Pyme Garantizada Bizland I $1.500.000.000 - ARS $1.500.000.000 TAM
 ON Pyme Garantizada Pallets
 jue, 3 dic II $1.000.000.000 - ARS $1.000.000.000 TAMAR+Mg 15,18 731 09/12/2028 SC Margen mié, 9 dic
 Jauregui
+USD 30.000.000 (amp. h/ USD 30.000.000 (amp. h/ AA+ (Fix SCR) / AA
+jue, 3 dic ON Minera Exar - III USD Mep A licitar 33,12 1096 10/12/2029 Tasa jue, 10 dic
+USD 75.000.000) USD 75.000.000) (Moody´s)
+Presentation Heading |
+Operaciones en Difusión
+OPERACIONES DE TERCEROS
+Fecha de Duration Última Fecha de Tipo de Fecha de
+Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
+Licitación (meses) Pago Licitación Liquidación
 AAA (Fix SCR) /
 vie, 4 dic FF Provincia Leasing VIII VDFA ARS $8.353.110.032 (20%; T+Mg; 50%) 7,13 462 15/03/2028 Margen mié, 9 dic
 AAA (UNTREF)
@@ -67,3 +53,10 @@ vie, 4 dic FF Provincia Leasing VIII VDFB ARS $379.686.820 (21%; T+Mg; 51%) 16,1
 USD 4.000.000 (amp. h/ USD 4.000.000 (amp. h/
 vie, 4 dic ON Las Taperitas - I USD Mep A licitar 22,46 913 09/06/2029 A- (Moody´s) Tasa mié, 9 dic
 USD 6.000.000) USD 6.000.000)
+$25.000.000.000 (amp. h/ $25.000.000.000 (amp. h/
+vie, 4 dic ON Nuevo Banco del Chaco - II ARS TAMAR+Mg 10,76 365 09/12/2027 A2 (Fix SCR) Margen mié, 9 dic
+$40.000.000.000) $40.000.000.000)
+mié, 9 dic FF Elebar XVIII VDFA ARS $5.350.960.000 (25%; T+100; 45%) 4,31 308 15/10/2027 A1+ (Fix SCR) TIR vie, 11 dic
+mié, 9 dic FF Elebar XVIII $6.264.669.000 VDFB ARS $672.632.000 (26%; T+200; 46%) 12,47 431 15/02/2028 BBB+ (Fix SCR) TIR vie, 11 dic
+mié, 9 dic FF Elebar XVIII VDFC ARS $241.077.000 (27%; T+300; 47%) 15,81 491 15/04/2028 B (Fix SCR) TIR vie, 11 dic
+jue, 10 dic ON Pyme Betania Construcciones I USD 1.300.000 - USD Mep USD 1.300.000 A licitar 24,92 1096 14/12/2029 SC Tasa lun, 14 dic
