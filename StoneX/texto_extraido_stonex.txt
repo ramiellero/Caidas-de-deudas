@@ -1,99 +1,23 @@
-14 de diciembre de 2026
+15 de diciembre de 2026
 Esteinformeseproveesolamenteparasuinformaciónynorepresentaunaofertaparacomprarovenderinstrumentos.Serecomiendaalosinteresadoscontactaralaentidadconlaqueoperan,oalaentidadqueleproveyóeste
 informe si desean más información. La información en este reporte se obtuvo de fuentes que StoneX Securities S.A. cree que sonconfiables, pero StoneX no garantiza que la información sea correcta o completa. Cualquier
 Presentation Heading | 1
 opinión o estimación contenida eneste reporte representael juicio actualde StoneX yestá sujetoa cambios sin previo aviso. StoneX Securities S.A. o sus vinculadas podrían proveerconsejo respecto a adquirir, mantener o
 venderlosinstrumentosnombradosenesteinforme.
-Resultados de la semana
+Resultados
 Tasa Spread TNA30d - Fecha de Duration Maturity Última Fecha de Tipo de Fecha de
 Tasa / Precio de Corte TIR Proyectada TNA (30días) Emisión Serie Clase Moneda VN Cupón Calificación
 Tamar Tamar Licitación (Meses) (días) Pago Licitación Liquidación
-35,25% 24,5625% 35,93% 6,53% 31,09% mié, 9 dic FF Elebar XVIII VDFA ARS $5.350.960.000 (25%; T+100; 45%) 4,28 308 15/10/2027 A1+ (Fix SCR) TIR vie, 11 dic
-26,00% 24,5625% 26,57% -0,77% 23,79% mié, 9 dic FF Elebar XVIII VDFB ARS $672.632.000 (26%; T+200; 46%) 12,49 431 15/02/2028 BBB+ (Fix SCR) TIR vie, 11 dic
-27,00% 24,5625% 27,53% 0,00% 24,56% mié, 9 dic FF Elebar XVIII VDFC ARS $241.077.000 (27%; T+300; 47%) 15,86 491 15/04/2028 B (Fix SCR) TIR vie, 11 dic
-ON CFN Garantizada (Integra en efectivo y/o en
-TAMAR+10,00% 24,5625% 39,31% 9,05% 33,61% mié, 9 dic XI - ARS $18.025.139.632 TAMAR+10,00% 12,72 548 14/06/2028 BBB+ (Fix SCR) Margen lun, 14 dic
-especie)
-Desierta - Desierta Desierta Desierta mié, 9 dic ON Credicuotas Consumo XXV - ARS Desierta Desierta 365 11/12/2027 A1 (Fix SCR) Tasa vie, 11 dic
-7,00% - 7,19% - - mié, 9 dic ON Credicuotas Consumo XXVI - USD Mep USD 30.161.500 7,00% 14,55 456 11/03/2028 A+ (Fix SCR) Tasa vie, 11 dic
-27,72% 24,5625% 33,92% 5,01% 29,57% jue, 10 dic FF Consubond 204 VDFA ARS $20.911.882.332 (20%; T+100; 40%) 4,00 290 27/09/2027 AAA (Fix SCR) TIR vie, 11 dic
-21,00% 24,5625% 25,65% -1,51% 23,05% jue, 10 dic FF Consubond 204 VDFB ARS $1.112.334.167 (21%; T+100; 41%) 9,85 318 25/10/2027 AA (Fix SCR) TIR vie, 11 dic
-TAMAR+5,00% 24,5625% 33,00% 4,30% 28,86% jue, 10 dic ON Arcor (Integra en efectivo y/o en especie) - 9 ARS $136.501.616.914 TAMAR+5,00% 15,24 548 14/06/2028 AAA (Fix SCR) Margen lun, 14 dic
-TAMAR+4,00% 24,5625% 31,77% 3,35% 27,91% jue, 10 dic ON Pyme Garantizada Lemiro Pablo Pietroboni I - ARS $2.500.000.000 TAMAR+4,00% 12,60 731 14/12/2028 SC Margen lun, 14 dic
-Letras de Tesorería de la Provincia del Chaco
-Px 103,99 24,5625% 31,19% 2,89% 27,45% jue, 10 dic - 18 ARS $56.699.297.981 27,00% TNA 1,15 35 15/01/2027 B (Fix SCR) Precio vie, 11 dic
-[Reapertura]
-Letras de Tesorería de la Provincia del Chaco
-Px 101,81 24,5625% 31,45% 3,10% 27,66% jue, 10 dic - 21 ARS $7.446.209.867 27,00% TNA 2,07 63 12/02/2027 B (Fix SCR) Precio vie, 11 dic
-[Reapertura]
-Letras de Tesorería de la Provincia del Chaco
-29,00% 24,5625% 32,31% 3,77% 28,33% jue, 10 dic - 24 ARS $14.508.584.509 29,00% TNA 2,99 91 12/03/2027 B (Fix SCR) Tasa vie, 11 dic
-[Nueva]
-Letras de Tesorería de la Provincia del Chaco
-TAMAR+5,50% 24,5625% 32,33% 3,78% 28,34% jue, 10 dic - 25 ARS $364.960.000 TAMAR+5,50% 5,98 182 11/06/2027 B (Fix SCR) Margen vie, 11 dic
-[Nueva]
-Letras de Tesorería de la Provincia del Chaco
-TAMAR+7,00% 24,5625% 31,57% 3,19% 27,76% jue, 10 dic - 26 ARS $130.000.000 TAMAR+7,00% 11,97 364 10/12/2027 B (Fix SCR) Margen vie, 11 dic
-[Nueva]
-Presentation Heading |
-Resultados de la semana
-Tasa Spread TNA30d - Fecha de Duration Maturity Última Fecha de Tipo de Fecha de
-Tasa / Precio de Corte TIR Proyectada TNA (30días) Emisión Serie Clase Moneda VN Cupón Calificación
-Tamar Tamar Licitación (Meses) (días) Pago Licitación Liquidación
-8,75% - 8,94% - - jue, 10 dic ON Pyme Betania Construcciones I - USD Mep USD 1.300.000 8,75% 24,96 1096 14/12/2029 SC Tasa lun, 14 dic
-7,50% - 7,64% - - jue, 10 dic ON Oleoductos del Valle - 8 USD Mep USD 95.148.160 7,50% 42,48 1461 14/12/2030 AAA (Fix SCR) Tasa lun, 14 dic
-Letra del Tesoro Nacional Capitalizable en
-TEM 2,36% 24,7500% 32,30% 3,57% 28,32% vie, 11 dic S16A7 - ARS $3.723.549.000.000 TEM 2,36% 4,01 122 16/04/2027 SC TEM mar, 15 dic
-Pesos [Nueva]
-Letra del Tesoro Nacional Capitalizable en
-TEM 2,60% 24,7500% 36,07% 6,45% 31,20% vie, 11 dic S31G7 - ARS $1.863.839.000.000 TEM 2,60% 8,52 259 31/08/2027 SC TEM mar, 15 dic
-Pesos [Nueva]
-Bono del Tesoro Nacional Cero Cupón con
-Px 129,65 - 5,93% - - vie, 11 dic TZXY7 - CER $836.646.000.000 0,00% 5,49 167 31/05/2027 SC Precio mar, 15 dic
-Ajuste por CER [Reapertura]
-Bono del Tesoro Nacional Cero Cupón con
-Px 103,85 - 7,90% - - vie, 11 dic TZXO7 - CER $2.294.290.000.000 0,00% 10,45 318 29/10/2027 SC Precio mar, 15 dic
-Ajuste por CER [Reapertura]
-Bono del Tesoro Nacional en Pesos Dual CER /
-Px 96,20 - 8,20% - - vie, 11 dic TXMD8 - CER / ARS $2.703.409.000.000 0,00% / TAMAR+3,00% 24,03 731 15/12/2028 SC Precio mar, 15 dic
-TAMAR [Reapertura]
-Bono del Tesoro Nacional en Pesos Dual CER /
-Px 95,50 - 8,57% - - vie, 11 dic TXMJ9 - CER / ARS $1.265.812.000.000 0,00% / TAMAR+3,00% 30,48 927 29/06/2029 SC Precio mar, 15 dic
-TAMAR [Reapertura]
-Letra del Tesoro Nacional Cero Cupón
-Px 98,46 - 5,42% - - vie, 11 dic D31M7 - USD Linked USD 256.000.000 0,00% 3,48 106 31/03/2027 SC Precio mar, 15 dic
-Vinculada al Dólar [Reapertura]
-Letra del Tesoro Nacional Cero Cupón
-Px 92,90 - 7,99% - - vie, 11 dic D30N7 - USD Linked USD 208.000.000 0,00% 11,51 350 30/11/2027 SC Precio mar, 15 dic
-Vinculada al Dólar [Nueva]
-TAMAR+3,99% 24,7500% 31,99% 3,33% 28,08% vie, 11 dic ON Pyme Garantizada Hreñuk I - ARS $2.916.666.665 TAMAR+3,99% 11,64 731 15/12/2028 SC Margen mar, 15 dic
+22,46% 25,0625% 35,23% 5,50% 30,56% lun, 14 dic FF Mercado Crédito LVII VDF ARS $202.499.999.997 (15%; T+100; 55%) 8,36 334 15/11/2027 AAA (Fix SCR) TIR mié, 16 dic
+TAMAR+4,00% 25,0625% 32,44% 3,36% 28,43% lun, 14 dic ON Pyme Garantizada Georgalos III - ARS $5.972.222.222 TAMAR+4,00% 19,03 793 16/02/2029 SC Margen mié, 16 dic
+Títulos de Deuda Pública de la Provincia de
+TAMAR+11,50% 25,0625% 41,89% 10,44% 35,50% lun, 14 dic I - ARS $68.333.333.333 Max (TNA 35%; TAMAR+11,50%) 10,57 365 15/12/2027 B (Fix SCR) Margen mar, 15 dic
+Santa Cruz [Nueva]
+Títulos de Deuda Pública de la Provincia de
+TAMAR+12,25% 25,0625% 42,86% 11,15% 36,21% lun, 14 dic II - ARS $33.333.333.333 Max (TNA 35%; TAMAR+12,25%) 14,40 731 15/12/2028 B- (Fix SCR) Margen mar, 15 dic
+Santa Cruz [Nueva]
 Presentation Heading |
 Licita hoy
-OPERACIONES DE TERCEROS
-Fecha de Duration Última Fecha de Tipo de Fecha de
-Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
-Licitación (meses) Pago Licitación Liquidación
-lun, 14 dic FF Mercado Crédito LVII $249.999.999.996 VDF ARS $202.499.999.997 (15%; T+100; 55%) 8,36 334 15/11/2027 AAA (Fix SCR) TIR mié, 16 dic
-$3.000.000.000 (amp. h/ $3.000.000.000 (amp. h/
-lun, 14 dic ON Pyme Garantizada Georgalos III - ARS TAMAR+Mg 19,08 793 16/02/2029 SC Margen mié, 16 dic
-$8.000.000.000) $8.000.000.000)
-Títulos de Deuda Pública de la
-lun, 14 dic I - ARS Max (TNA 35%; TAMAR+Mg) 10,74 365 15/12/2027 B (Fix SCR) Margen mar, 15 dic
-Provincia de Santa Cruz [Nueva]
-$50.000.000.000 (amp. h/ $50.000.000.000 (amp. h/
-$350.000.000.000) $350.000.000.000)
-Títulos de Deuda Pública de la
-lun, 14 dic II - ARS Max (TNA 35%; TAMAR+Mg) 14,85 731 15/12/2028 B- (Fix SCR) Margen mar, 15 dic
-Provincia de Santa Cruz [Nueva]
-Presentation Heading |
-Operaciones en Difusión
-STONEX
-Fecha de Duration Última Fecha de Tipo de Fecha de
-Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
-Licitación (meses) Pago Licitación Liquidación
-mié, 16 dic FF Megabono Crédito 358 VDFA ARS $5.546.829.745 (23%; T+Mg; 42%) 4,16 252 27/08/2027 AAA (Fix SCR) Margen vie, 18 dic
-$6.666.862.674
-mié, 16 dic FF Megabono Crédito 358 VDFB ARS $1.120.032.929 (25%; T+Mg; 50%) 9,48 313 27/10/2027 AA- (Fix SCR) Margen vie, 18 dic
 OPERACIONES DE TERCEROS
 Fecha de Duration Última Fecha de Tipo de Fecha de
 Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
@@ -104,11 +28,6 @@ mar, 15 dic FF Creditech IX VDFC ARS $3.000.000.000 30,00% 13,70 481 10/04/2028 
 $1.500.000.000 (amp. h/ $1.500.000.000 (amp. h/
 mar, 15 dic ON Pyme Garantizada Olca I - ARS TAMAR+Mg 17,18 731 17/12/2028 SC Margen jue, 17 dic
 $2.500.000.000) $2.500.000.000)
-Operaciones en Difusión
-OPERACIONES DE TERCEROS
-Fecha de Duration Última Fecha de Tipo de Fecha de
-Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
-Licitación (meses) Pago Licitación Liquidación
 Letras del Tesoro de la Provincia de
 mar, 15 dic LBE27 - ARS 0,00% 1,15 35 21/01/2027 ML B (Moody´s) Precio jue, 17 dic
 Buenos Aires [Reapertura]
@@ -124,12 +43,61 @@ Buenos Aires [Nueva]
 Letras del Tesoro de la Provincia de
 mar, 15 dic - - CER TNA a licitar 9,21 280 23/09/2027 ML B (Moody´s) Tasa jue, 17 dic
 Buenos Aires [Nueva]
+mar, 15 dic [OFERTA DE CANJE] ON IMPSA - USD 74.968.320 IX USD Mep USD 74.968.320 1,50% 158,17 6584 31/12/2044 SC Por Adhesión mar, 22 dic
+Presentation Heading |
+Operaciones en Difusión
+STONEX
+Fecha de Duration Última Fecha de Tipo de Fecha de
+Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
+Licitación (meses) Pago Licitación Liquidación
+mié, 16 dic FF Megabono Crédito 358 VDFA ARS $5.546.829.745 (23%; T+Mg; 42%) 4,16 252 27/08/2027 AAA (Fix SCR) Margen vie, 18 dic
+$6.666.862.674
+mié, 16 dic FF Megabono Crédito 358 VDFB ARS $1.120.032.929 (25%; T+Mg; 50%) 9,48 313 27/10/2027 AA- (Fix SCR) Margen vie, 18 dic
+OPERACIONES DE TERCEROS
+Fecha de Duration Última Fecha de Tipo de Fecha de
+Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
+Licitación (meses) Pago Licitación Liquidación
 mié, 16 dic ON Banco Comafi - XXVIII USD Mep A licitar 14,72 456 18/03/2028 A informar Tasa vie, 18 dic
 USD 20.000.000 (amp. h/ USD 20.000.000 (amp. h/
 USD 50.000.000) USD 50.000.000)
 mié, 16 dic ON Banco Comafi - XXIX USD Cable A licitar 17,54 548 18/06/2028 A informar Tasa vie, 18 dic
+USD 30.000.000 (amp. h/ USD 30.000.000 (amp. h/
+mié, 16 dic ON Telecom Argentina - 31 USD Mep A licitar 33,12 1096 18/12/2029 AAA (Fix SCR) Tasa vie, 18 dic
+USD 80.000.000) USD 80.000.000)
+mié, 16 dic ON Spark Energy Solutions I USD 3.000.000 - USD Mep USD 3.000.000 A licitar 22,29 1096 18/12/2029 BBB+ (Fix SCR) Tasa vie, 18 dic
 jue, 17 dic FF Telluria II USD 13.979.528 VDF USD Mep USD 10.630.000 5,00% 6,40 276 20/09/2027 A1+ (Fix SCR) Precio vie, 18 dic
 jue, 17 dic ON Plaza Logística - 5 Adicionales USD Mep 6,50% 27,30 917 26/06/2029 A informar Precio mar, 22 dic
 USD 20.000.000 (amp. h/ USD 20.000.000 (amp. h/
 USD 25.000.000) USD 25.000.000)
 jue, 17 dic ON Plaza Logística - 6 Adicionales USD Mep 7,00% 40,39 1397 19/10/2030 A informar Precio mar, 22 dic
+Operaciones en Difusión
+OPERACIONES DE TERCEROS
+Fecha de Duration Última Fecha de Tipo de Fecha de
+Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
+Licitación (meses) Pago Licitación Liquidación
+(i) 24,9375% para el 1er servicio;
+AAA (S&P National
+jue, 17 dic FF Red Mutual 73 VDFS ARS $10.875.000.000 (ii) (20%; T+100; 45%) para los 4,20 303 20/10/2027 Precio lun, 21 dic
+Ratings)
+siguientes servicios
+$13.050.000.000
+(i) 25,9375% para el 1er servicio;
+BBB (S&P National
+jue, 17 dic FF Red Mutual 73 VDFB ARS $2.175.000.000 (ii) (25%; T+200; 50%) para los 12,40 426 20/02/2028 Precio lun, 21 dic
+Ratings)
+siguientes servicios
+Títulos de Deuda de la Provincia de
+jue, 17 dic Córdoba (Integra en efectivo y/o en - 7 CER A licitar 22,84 731 22/12/2028 A informar Tasa mar, 22 dic
+especie) [Nueva] USD 50.000.000 (amp. h/ USD 50.000.000 (amp. h/
+monto máximo del monto máximo del
+programa) programa)
+Títulos de Deuda de la Provincia de
+jue, 17 dic - 8 USD Mep A licitar 32,74 1096 22/12/2029 A informar Tasa mar, 22 dic
+Córdoba [Nueva]
+ON Pyme Garantizada Centro
+vie, 18 dic I 1 USD Mep A licitar 19,91 731 22/12/2028 SC Tasa mar, 22 dic
+Desarrollo Agrícola
+USD 950.000 USD 950.000
+ON Pyme Garantizada Centro
+vie, 18 dic I 2 USD Linked A licitar 15,81 548 22/06/2028 SC Tasa mar, 22 dic
+Desarrollo Agrícola
