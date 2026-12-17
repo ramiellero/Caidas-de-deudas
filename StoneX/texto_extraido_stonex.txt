@@ -1,4 +1,4 @@
-16 de diciembre de 2026
+17 de diciembre de 2026
 Esteinformeseproveesolamenteparasuinformaciónynorepresentaunaofertaparacomprarovenderinstrumentos.Serecomiendaalosinteresadoscontactaralaentidadconlaqueoperan,oalaentidadqueleproveyóeste
 informe si desean más información. La información en este reporte se obtuvo de fuentes que StoneX Securities S.A. cree que sonconfiables, pero StoneX no garantiza que la información sea correcta o completa. Cualquier
 Presentation Heading | 1
@@ -8,54 +8,19 @@ Resultados
 Tasa Spread TNA30d - Fecha de Duration Maturity Última Fecha de Tipo de Fecha de
 Tasa / Precio de Corte TIR Proyectada TNA (30días) Emisión Serie Clase Moneda VN Cupón Calificación
 Tamar Tamar Licitación (Meses) (días) Pago Licitación Liquidación
-Letras del Tesoro de la Provincia de Buenos
-Px 97,52 25,2500% 29,91% 1,21% 26,46% mar, 15 dic LBE27 - ARS $640.028.563.126 0,00% 1,15 35 21/01/2027 ML B (Moody´s) Precio jue, 17 dic
-Aires [Reapertura]
-Letras del Tesoro de la Provincia de Buenos
-Px 95,47 25,2500% 30,82% 1,92% 27,17% mar, 15 dic - - ARS $102.121.760.174 0,00% 2,07 63 18/02/2027 ML B (Moody´s) Precio jue, 17 dic
-Aires [Nueva]
-Letras del Tesoro de la Provincia de Buenos
-TEM 2,35% 25,2500% 32,25% 3,03% 28,28% mar, 15 dic - - ARS $24.749.434.999 TEM 2,35% 2,99 91 18/03/2027 ML B (Moody´s) TEM jue, 17 dic
-Aires [Nueva]
-Letras del Tesoro de la Provincia de Buenos
-TAMAR+6,25% 25,2500% 35,37% 5,42% 30,67% mar, 15 dic - - ARS $15.558.511.998 TAMAR+6,25% 5,98 189 24/06/2027 ML B (Moody´s) Margen jue, 17 dic
-Aires [Nueva]
-Letras del Tesoro de la Provincia de Buenos
-8,50% - 8,58% - - mar, 15 dic - - CER $8.401.131.999 8,50% 9,21 280 23/09/2027 ML B (Moody´s) Tasa jue, 17 dic
-Aires [Nueva]
-30,75% 25,2500% 37,47% 7,00% 32,25% mar, 15 dic FF Creditech IX VDFA ARS $15.400.000.000 (20%; T+100; 45%) 4,98 298 10/10/2027 AAA (Moody´s) TIR mié, 16 dic
-34,17% 25,2500% 39,49% 8,50% 33,75% mar, 15 dic FF Creditech IX VDFB ARS $1.200.000.000 (22%; T+200; 47%) 10,71 329 10/11/2027 A- (Moody´s) TIR mié, 16 dic
-44,33% 25,2500% 43,62% 11,50% 36,75% mar, 15 dic FF Creditech IX VDFC ARS $3.000.000.000 30,00% 13,75 481 10/04/2028 B+ (Moody´s) TIR mié, 16 dic
-TAMAR+5,50% 25,2500% 34,48% 4,74% 29,99% mar, 15 dic ON Pyme Garantizada Olca I - ARS $2.500.000.000 TAMAR+5,50% 17,04 731 17/12/2028 SC Margen jue, 17 dic
-TAMAR+4,49% 25,2500% 33,22% 3,78% 29,03% mar, 15 dic ON Pyme Garantizada Vial 8 I - ARS $2.622.222.222 TAMAR+4,49% 17,12 731 17/12/2028 SC Margen jue, 17 dic
+TAMAR+5,50% 25,3125% 35,51% 5,46% 30,77% mié, 16 dic FF Megabono Crédito 358 VDFA ARS $5.546.829.745 (23%; T+550; 42%) 4,23 252 27/08/2027 AAA (Fix SCR) Margen vie, 18 dic
+TAMAR+6,00% 25,3125% 34,47% 4,67% 29,98% mié, 16 dic FF Megabono Crédito 358 VDFB ARS $1.120.032.929 (25%; T+600; 50%) 9,49 346 29/11/2027 AA- (Fix SCR) Margen vie, 18 dic
+5,00% - 5,07% - - mié, 16 dic ON Banco Comafi - XXVIII USD Mep USD 27.727.545 5,00% 14,77 456 18/03/2028 AA (Fix SCR) Tasa vie, 18 dic
+5,50% - 5,58% - - mié, 16 dic ON Banco Comafi - XXIX USD Cable USD 5.003.143 5,50% 17,57 548 18/06/2028 AA (Fix SCR) Tasa vie, 18 dic
+7,25% - 7,38% - - mié, 16 dic ON Telecom Argentina - 31 USD Mep USD 80.000.000 7,25% 33,02 1096 18/12/2029 AAA (Fix SCR) Tasa vie, 18 dic
+- - - - - jue, 17 dic [SUSPENDIDA] FF Telluria II VDF USD Mep - 5,00% - 276 20/09/2027 A1+ (Fix SCR) Precio vie, 18 dic
+9,00% - 9,22% - - mié, 16 dic ON Spark Energy Solutions I - USD Mep USD 3.000.000 9,00% 22,20 1096 18/12/2029 BBB+ (Fix SCR) Tasa vie, 18 dic
 Presentation Heading |
 Licita hoy
-STONEX
-Fecha de Duration Última Fecha de Tipo de Fecha de
-Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
-Licitación (meses) Pago Licitación Liquidación
-mié, 16 dic FF Megabono Crédito 358 VDFA ARS $5.546.829.745 (23%; T+Mg; 42%) 4,16 252 27/08/2027 AAA (Fix SCR) Margen vie, 18 dic
-$6.666.862.674
-mié, 16 dic FF Megabono Crédito 358 VDFB ARS $1.120.032.929 (25%; T+Mg; 50%) 9,48 313 27/10/2027 AA- (Fix SCR) Margen vie, 18 dic
 OPERACIONES DE TERCEROS
 Fecha de Duration Última Fecha de Tipo de Fecha de
 Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
 Licitación (meses) Pago Licitación Liquidación
-mié, 16 dic ON Banco Comafi - XXVIII USD Mep A licitar 14,72 456 18/03/2028 AA (Fix SCR) Tasa vie, 18 dic
-USD 20.000.000 (amp. h/ USD 20.000.000 (amp. h/
-USD 50.000.000) USD 50.000.000)
-mié, 16 dic ON Banco Comafi - XXIX USD Cable A licitar 17,54 548 18/06/2028 AA (Fix SCR) Tasa vie, 18 dic
-USD 30.000.000 (amp. h/ USD 30.000.000 (amp. h/
-mié, 16 dic ON Telecom Argentina - 31 USD Mep A licitar 33,12 1096 18/12/2029 AAA (Fix SCR) Tasa vie, 18 dic
-USD 80.000.000) USD 80.000.000)
-mié, 16 dic ON Spark Energy Solutions I USD 3.000.000 - USD Mep USD 3.000.000 A licitar 22,29 1096 18/12/2029 BBB+ (Fix SCR) Tasa vie, 18 dic
-Presentation Heading |
-Operaciones en Difusión
-OPERACIONES DE TERCEROS
-Fecha de Duration Última Fecha de Tipo de Fecha de
-Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
-Licitación (meses) Pago Licitación Liquidación
-jue, 17 dic FF Telluria II USD 13.979.528 VDF USD Mep USD 10.630.000 5,00% 6,40 276 20/09/2027 A1+ (Fix SCR) Precio vie, 18 dic
 AA (Fix SCR) / AA
 jue, 17 dic ON Plaza Logística - 5 Adicionales USD Mep 6,50% 27,30 917 26/06/2029 Precio mar, 22 dic
 (Moody´s)
@@ -77,28 +42,29 @@ Ratings)
 siguientes servicios
 Títulos de Deuda de la Provincia de
 AA (Fix SCR) / AA-
-jue, 17 dic Córdoba (Integra en efectivo y/o en - 7 CER A licitar 22,84 731 22/12/2028 Tasa mar, 22 dic
+jue, 17 dic Córdoba Garantizados (Integra en - 7 CER A licitar 22,84 731 22/12/2028 Tasa mar, 22 dic
 (Moody´s)
-especie) [Nueva] USD 50.000.000 (amp. h/ USD 50.000.000 (amp. h/
+efectivo y/o en especie) [Nueva] USD 50.000.000 (amp. h/ USD 50.000.000 (amp. h/
 monto máximo del monto máximo del
 programa) programa)
 Títulos de Deuda de la Provincia de AA (Fix SCR) / AA-
 jue, 17 dic - 8 USD Mep A licitar 32,74 1096 22/12/2029 Tasa mar, 22 dic
-Córdoba [Nueva] (Moody´s)
+Córdoba Garantizados [Nueva] (Moody´s)
 jue, 17 dic FF Cuotas Cencosud LXIV VDFA ARS $27.300.203.128 (20%; T+300; 40%) 3,63 245 20/08/2027 AAA (Fix SCR) Precio vie, 18 dic
 $30.169.101.768
 jue, 17 dic FF Cuotas Cencosud LXIV VDFB ARS $2.868.898.640 (20%; T+300; 40%) 8,94 306 20/10/2027 BB- (Fix SCR) Precio vie, 18 dic
+USD 10.000.000 (amp. h/ USD 10.000.000 (amp. h/
+jue, 17 dic ON Banco Voii - 1 USD Mep A licitar 11,80 365 21/12/2027 A2 (Fix SCR) Tasa lun, 21 dic
+USD 15.000.000) USD 15.000.000)
+Letras del Tesoro de la Provincia del $10.000.000.000 $10.000.000.000
+jue, 17 dic CXXVI - ARS Máx {TNA a licitar;TAMAR+5,50%} 3,32 101 29/03/2027 ML B (Moody´s) Tasa vie, 18 dic
+Chubut (ampliable) (ampliable)
+Presentation Heading |
 Operaciones en Difusión
 OPERACIONES DE TERCEROS
 Fecha de Duration Última Fecha de Tipo de Fecha de
 Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
 Licitación (meses) Pago Licitación Liquidación
-USD 10.000.000 (amp. h/ USD 10.000.000 (amp. h/
-jue, 17 dic ON Banco Voii - 1 USD Mep A licitar 11,80 365 21/12/2027 A informar Tasa lun, 21 dic
-USD 15.000.000) USD 15.000.000)
-Letras del Tesoro de la Provincia del $10.000.000.000 $10.000.000.000
-jue, 17 dic CXXVI - ARS Máx {TNA a licitar;TAMAR+5,50%} 3,32 101 29/03/2027 ML B (Moody´s) Tasa vie, 18 dic
-Chubut (ampliable) (ampliable)
 ON Pyme Garantizada Centro
 vie, 18 dic I 1 USD Mep A licitar 19,91 731 22/12/2028 SC Tasa mar, 22 dic
 Desarrollo Agrícola
@@ -109,4 +75,31 @@ Desarrollo Agrícola
 vie, 18 dic FF Ricardo Venturino Dólares (Pyme) II VDFA USD Mep USD 4.267.500 9,00% 13,80 783 12/02/2029 AAA (Moody´s) Precio mar, 22 dic
 USD 4.737.500
 vie, 18 dic FF Ricardo Venturino Dólares (Pyme) II VDFB USD Linked USD 470.000 10,00% 26,60 840 10/04/2029 A (Moody´s) Precio mar, 22 dic
+$20.000.000.000 (amp. h/
+vie, 18 dic Bono de la Municipalidad de Rosario - A ARS TAMAR+Mg 10,57 548 22/06/2028 A (Fix SCR) Margen mar, 22 dic
+$60.000.000.000)
+$72.000.000.000 (máximo
+en conjunto)
+$20.000.000.000 (amp. h/
+vie, 18 dic Bono de la Municipalidad de Rosario - B ARS TAMAR+Mg 16,15 1096 22/12/2029 A (Fix SCR) Margen mar, 22 dic
+$60.000.000.000)
+Operaciones en Difusión
+OPERACIONES DE TERCEROS
+Fecha de Duration Última Fecha de Tipo de Fecha de
+Emisión Serie VN Emisión Clase Moneda VN Cupón Maturity (días) Rating
+Licitación (meses) Pago Licitación Liquidación
 lun, 21 dic FF Frávega Cupones I $10.343.026.060 VDF ARS $10.343.026.060 (20%; T+100; 40%) 1,41 139 10/05/2027 A1+ (Fix SCR) TIR mar, 22 dic
+lun, 21 dic FF Pyme Inverlease FSA III VDFA ARS $2.583.078.052 (20%; T+100; 45%) 7,47 454 20/03/2028 AA (Fix SCR) TIR mar, 22 dic
+$5.609.317.900
+lun, 21 dic FF Pyme Inverlease FSA III VDFB ARS $114.990.445 (21%; T+200; 46%) 15,21 485 20/04/2028 A (Fix SCR) TIR mar, 22 dic
+USD 4.000.000 (amp. h/ USD 4.000.000 (amp. h/
+lun, 21 dic ON Pro-De-Man Avalada (Pyme) I - USD Mep A licitar 27,66 1096 23/12/2029 A (Moody´s) Tasa mié, 23 dic
+USD 7.000.000) USD 7.000.000)
+ON Pyme Garantizada Compañía
+lun, 21 dic I $300.000.000 - ARS $300.000.000 TAMAR+Mg 11,48 731 23/12/2028 SC Margen mié, 23 dic
+Industrial del Sur
+ON Pyme Garantizada Asociación
+$500.000.000 (amp. h/ $500.000.000 (amp. h/
+lun, 21 dic Civil Sumatoria para una Nueva - X ARS TAMAR+Mg 12,97 731 23/12/2028 SC Margen mié, 23 dic
+$1.000.000.000) $1.000.000.000)
+Economía [Bono SVS]
